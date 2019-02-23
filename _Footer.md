@@ -1,1 +1,1 @@
-@[Sogrey](https://github.com/Sogrey)
+@[Sogrey](https://github.com/Sogrey)' [blog](https://sogrey.github.io/)
